@@ -1,3 +1,7 @@
+<a href="https://ghfind.com/u/2409324124?ref=badge">
+  <img src="https://ghfind.com/api/card/mini/2409324124?theme=light&amp;lang=zh" alt="GitHub Roast 评分卡" width="440" />
+</a>
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/shinonome-bbs-mobile.svg" />
   <img src="assets/shinonome-bbs.svg" width="840" alt="Shinonome / 东云" />
@@ -186,10 +190,6 @@ Bilibili 机器学习 / 深度学习技术内容，以及 AI 教学 PPT、讲稿
 </picture>
 
 [`[VIEW SNAKE / ORIGINAL SIZE]`](https://raw.githubusercontent.com/2409324124/2409324124/output/github-contribution-grid-snake.svg)
-
-<a href="https://ghfind.com/u/2409324124?ref=badge">
-  <img src="https://ghfind.com/api/card/mini/2409324124?theme=light&amp;lang=zh" alt="GitHub Roast 评分卡" width="440" />
-</a>
 
 `+---------------- END OF TRANSMISSION ----------------+`
 

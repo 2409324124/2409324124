@@ -187,6 +187,10 @@ Bilibili 机器学习 / 深度学习技术内容，以及 AI 教学 PPT、讲稿
 
 [`[VIEW SNAKE / ORIGINAL SIZE]`](https://raw.githubusercontent.com/2409324124/2409324124/output/github-contribution-grid-snake.svg)
 
+<a href="https://ghfind.com/u/2409324124?ref=badge">
+  <img src="https://ghfind.com/api/card/mini/2409324124?theme=light&amp;lang=zh" alt="GitHub Roast 评分卡" width="440" />
+</a>
+
 `+---------------- END OF TRANSMISSION ----------------+`
 
 [`[RETURN TO HOME]`](https://shinonome.xyz/)
